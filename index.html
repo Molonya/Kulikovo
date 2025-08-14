@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Кулик</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+      <img src="/Logo.png" alt="Кулик">
+        <div class="nav">
+          <div class="searchbar">
+            <input type="text" placeholder="Авторы, произведения, метки"
+            onfocus="this.placeholder=''"
+            onblur="this.placeholder='Авторы, произведения, метки'">
+            <button>
+            </button>
+          </div>
+          <button class="create_post">
+            Написать
+          </button>
+        </div>
+        <div class="switcher-prf">
+          <ul>
+            <li>
+            <input type="checkbox" name="light" id="light">
+            </li>
+          </ul>
+          <button class="profile">
+           ВК
+          </button>
+        </div>
+    </div>
+    <div class="feed">
+      <div class="feed-header">
+        <div class="post-sort">
+          <button class="popular">
+           Популярное
+          </button>
+          <button class="new">
+            Свежее
+          </button>
+          <button class="filter" alt="Отфильтровать">
+          </button>
+        </div>
+        <div class="date-selector">
+          <span>за</span>
+          <select class="sort-date">
+           <option value="today" selected>сегодня</option>
+           <option value="month">этот месяц</option>
+            <option value="year">этот год</option>
+           <option value="all">все время</option>
+          </select>
+        </div>
+      </div>
+      <div class="cr-post-box">
+        <div class="part-one">
+            <div class="note add-tags__note">
+              <span class="text note__text">Ваше произведение проще найти, если добавить к нему метку:</span>
+            </div>
+          <button class="sketch-button cr-post-box__sketch-button">
+            <span>выбрать из черновиков</span>
+          </button>
+        </div>
+        <div class="part-two">
+          <div class="add-tags part-two__add-tags">
+            <button class="tag" alt="метка">русский</button>
+            <button class="tag tag__add" alt="добавить метки">&nbsp</button>
+          </div>
+          <div class="post">
+            <h1>Название</h1>
+            <p>Текст произведения</p>
+          </div>
+        </div>
+      </div>
+      <div class="post-box">
+        <div class="tag-column">
+          <div class="tag-cloud">
+            <button class="tag" alt="метка">
+              русский
+            </button>
+            <button class="tag" alt="метка">
+              пушкин
+            </button>
+            <button class="tag" alt="метка">
+              стихи
+            </button>
+            <button class="tag" alt="метка">
+              ямб
+            </button>
+          </div>
+        </div>
+        <div class="content">
+          <div class="post-date">5 мин</div>
+          <div class="post">
+          <h1>Няне</h1>
+          <p>Подруга дней моих суровых,<br>
+          Голубка дряхлая моя!<br>
+          Одна в глуши лесов сосновых<br>
+          Давно, давно ты ждешь меня.<br>
+          <br>  
+          Ты под окном своей светлицы<br>
+          Горюешь, будто на часах,<br>
+          И медлят поминутно спицы<br>
+          В твоих наморщенных руках.<br>
+          <br>  
+          Глядишь в забытые вороты<br>
+          На черный отдаленный путь:<br>
+          Тоска, предчувствия, заботы<br>
+          Теснят твою всечасно грудь.<br>
+          То чудится тебе…</p>
+          <div class="author"><a href="" alt="Автор">А.С. Пушкин</a></div>
+          </div>
+        </div>
+        <div class="nav-row">
+          <div class="int-buttons">
+            <button class="post-share" alt="Поделиться">
+            </button>
+            <button class="post-fav" alt="В избранное">
+            </button>
+            <button class="post-comments" alt="Мнения">
+            </button>
+          </div>
+              <button class="post-likes" alt="Нравится">
+              </button>
+        </div>
+      </div>
+    </div>
+</body>
+</html>
